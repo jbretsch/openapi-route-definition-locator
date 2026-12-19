@@ -21,7 +21,7 @@ the<io.spring.gradle.dependencymanagement.dsl.DependencyManagementExtension>().a
 
 val springCloudDependenciesVersion = "2024.0.3"
 val lombokVersion = "1.18.48"
-val spockVersion = "2.4-M1-groovy-4.0"
+val spockVersion = "2.5-groovy-4.0"
 
 dependencies {
     implementation(platform("org.springframework.cloud:spring-cloud-dependencies:${springCloudDependenciesVersion}"))
