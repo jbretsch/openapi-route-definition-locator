@@ -16,7 +16,7 @@ tasks.jar {
 }
 
 dependencies {
-    implementation(platform("org.springframework.cloud:spring-cloud-dependencies:2025.1.6"))
+    implementation(platform("org.springframework.cloud:spring-cloud-dependencies:2026.0.1"))
     implementation("org.springframework.cloud:spring-cloud-starter-gateway-server-webflux")
     implementation(project(":openapi-route-definition-locator-spring-cloud-starter"))
     runtimeOnly("org.springframework.boot:spring-boot-starter-actuator")
@@ -31,6 +31,6 @@ java {
 }
 
 tasks.getByName<org.springframework.boot.gradle.tasks.bundling.BootBuildImage>("bootBuildImage") {
-    environment.set(mapOf("BP_JVM_VERSION" to "17"))
+    environment.set(mapOf("BP_JVM_VERSION" to "17", "BP_SPRING_CLOUD_BINDINGS_DISABLED" to "true"))
     imageName.set("bretti.net/sample-api-gateway:latest")
 }
