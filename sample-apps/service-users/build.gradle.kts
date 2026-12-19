@@ -32,6 +32,6 @@ java {
 }
 
 tasks.getByName<org.springframework.boot.gradle.tasks.bundling.BootBuildImage>("bootBuildImage") {
-    environment.set(mapOf("BP_JVM_VERSION" to "17"))
+    environment.set(mapOf("BP_JVM_VERSION" to "17", "BP_SPRING_CLOUD_BINDINGS_DISABLED" to "true"))
     imageName.set("bretti.net/sample-service-users:latest")
 }

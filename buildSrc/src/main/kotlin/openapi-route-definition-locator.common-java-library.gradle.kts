@@ -19,7 +19,7 @@ the<io.spring.gradle.dependencymanagement.dsl.DependencyManagementExtension>().a
     }
 }
 
-val springCloudDependenciesVersion = "2025.1.6"
+val springCloudDependenciesVersion = "2026.0.1"
 val lombokVersion = "1.18.48"
 val spockVersion = "2.5-groovy-5.0"
 
@@ -34,7 +34,7 @@ dependencies {
 
 java {
     group = "net.bretti.openapi-route-definition-locator"
-    version = "1.1.3-sc-2025.1-SNAPSHOT"
+    version = "1.1.3-sc-2026.0-SNAPSHOT"
     toolchain {
         // Keep the same Java compatibility as Spring Cloud Gateway.
         languageVersion.set(JavaLanguageVersion.of(17))
